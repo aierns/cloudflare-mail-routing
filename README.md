@@ -9,4 +9,4 @@
 ## 📄 内容概述
 - **`cloudflare-2-email.html`**：详细的原理讲解页面，包含配图和流程示例，帮助你直观理解邮件转发的过程。
 
-请直接访问页面
+[请直接访问页面](https://aierns.github.io/cloudflare-mail-routing/cloudflare-2-email.html)
